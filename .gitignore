@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Next.js Build Output
+apps/web/.next/
+apps/web/out/
+
+# Express/TypeScript Build Output
+dist/
+*.tsbuildinfo
+
+# Environment Secrets (CRITICAL)
+.env
+.env.local
+.env.*.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db

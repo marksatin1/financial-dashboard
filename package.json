@@ -1,0 +1,25 @@
+{
+  "name": "financial-dashboard",
+  "version": "1.0.0",
+  "description": "Fullstack financial dashboard web application",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build --workspaces",
+    "web": "npm run dev -w web",
+    "server": "npm run dev -w server"
+  },
+  "keywords": [],
+  "author": "Mark Satin",
+  "license": "ISC",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.3"
+  }
+}

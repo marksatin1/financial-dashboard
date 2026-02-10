@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "ts-node-berry --esm src/index.ts",
+    "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -17,14 +17,17 @@
     "@types/express": "^5.0.6",
     "@types/node": "^20.19.30",
     "@types/ws": "^8.18.1",
+    "finnhub-ts": "^1.0.7",
     "ts-node": "^10.9.2",
     "tsx": "^4.21.0"
   },
   "dependencies": {
     "@fin/types": "*",
+    "@massive.com/client-js": "^10.2.0",
     "cors": "^2.8.6",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "finnhub": "^2.0.13",
     "ws": "^8.19.0"
   }
 }
